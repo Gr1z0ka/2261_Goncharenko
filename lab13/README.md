@@ -24,6 +24,12 @@
 
 *Выведите размер объекта в байтах.*
 
+<img width="884" height="177" alt="image" src="https://github.com/user-attachments/assets/68f6f200-beca-4dd9-b7d7-66fedf258d1a" />
+
+
+<img width="638" height="639" alt="image" src="https://github.com/user-attachments/assets/7ce1576e-c76a-4163-9c6f-1cf03c789d6f" />
+
+
 ### Задание 2 **(2)**
 
 *Запишите класс* **extbox**, *наследующий класс* **box**. *Добавьте в новый класс еще одно поле*
