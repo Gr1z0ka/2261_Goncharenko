@@ -96,6 +96,32 @@ int main() {
 
 *В отчет запишите выводы.*
 
+```
+#include <iostream>
+#include "box.hpp"
+#include "extbox.hpp"
+
+int main() {
+    box a(10, 6, 5);
+    extbox b(10, 6, 5, 1);
+    box *x = new box(10, 6, 5);
+    extbox *y = new extbox(10, 6, 5, 1);
+
+    std::cout << "&a = " << &a << std::endl;
+    a.addr();
+    std::cout << "&b = " << &b << std::endl;
+    b.addr();
+    std::cout << "x = " << x << std::endl;
+    x->addr();
+    std::cout << "y = " << y << std::endl;
+    y->addr();
+
+    delete x;
+    delete y;
+    return 0;
+}
+```
+
 ### Задание 4 **(2)**
 
 *Измените создание одного из объектов* **extbox** *так, чтобы он создавался в куче в куче через указатель на* **box**.
@@ -107,6 +133,10 @@ box *y = new extbox(10, 6, 3, 1);
 *Как компилятор определяет из какого класса следует вызвать метод?*
 
 *В отчет запишите выводы.*
+
+<img width="962" height="312" alt="image" src="https://github.com/user-attachments/assets/c255a127-9e2b-4b60-bd60-ea27aa1da768" />
+
+Для a и х вызывался метол volume из класса box, a для b и y из extbot. Класс для выбора метода определяется исходя из типа создаваемой переменной. С++ в момент трансляции видит тип переменной а значение он знает
 
 ### Задание 5 **(2)**
 
