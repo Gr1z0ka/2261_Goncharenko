@@ -54,7 +54,7 @@
 
 *В отчет запишите выводы.*
 
-<img width="829" height="369" alt="image" src="https://github.com/user-attachments/assets/ad2f9b2d-bbcd-4e21-89dd-785e7b9f0009" />
+<img width="1021" height="416" alt="image" src="https://github.com/user-attachments/assets/78e9b0ee-7fc5-4b7f-b9e4-ddd6df5939c7" />
 
 
 ### Задание 4 **(2)**
