@@ -69,7 +69,8 @@ box *y = new extbox(10, 6, 3, 1);
 
 *В отчет запишите выводы.*
 
-<img width="962" height="312" alt="image" src="https://github.com/user-attachments/assets/c255a127-9e2b-4b60-bd60-ea27aa1da768" />
+<img width="993" height="301" alt="image" src="https://github.com/user-attachments/assets/a9bde78e-5ca1-44d5-be5e-783ed3d29418" />
+
 
 Для a и х вызывался метол volume из класса box, a для b и y из extbot. Класс для выбора метода определяется исходя из типа создаваемой переменной. С++ в момент трансляции видит тип переменной а значение он знает
 
