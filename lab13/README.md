@@ -54,31 +54,8 @@
 
 *В отчет запишите выводы.*
 
-```
-#include <iostream>
-#include "box.hpp"
-#include "extbox.hpp"
+<img width="829" height="369" alt="image" src="https://github.com/user-attachments/assets/ad2f9b2d-bbcd-4e21-89dd-785e7b9f0009" />
 
-int main() {
-    box a(10, 6, 5);
-    extbox b(10, 6, 5, 1);
-    box *x = new box(10, 6, 5);
-    extbox *y = new extbox(10, 6, 5, 1);
-
-    std::cout << "&a = " << &a << std::endl;
-    a.addr();
-    std::cout << "&b = " << &b << std::endl;
-    b.addr();
-    std::cout << "x = " << x << std::endl;
-    x->addr();
-    std::cout << "y = " << y << std::endl;
-    y->addr();
-
-    delete x;
-    delete y;
-    return 0;
-}
-```
 
 ### Задание 4 **(2)**
 
