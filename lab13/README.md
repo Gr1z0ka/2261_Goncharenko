@@ -41,52 +41,10 @@
 
 *Проверьте работу методов.*
 
+<img width="886" height="240" alt="image" src="https://github.com/user-attachments/assets/01acdcd5-5732-439e-9d64-306278a85dc7" />
 
-```
-#include "box.hpp"
-#include <iostream>
+<img width="804" height="421" alt="image" src="https://github.com/user-attachments/assets/b994f8e5-79e4-4a18-9762-e591f6214326" />
 
-class extbox : public box {
-private:
-    double thickness;
-
-public:
-    extbox(double _length, double _width, double _height, double _thickness) :
-        box(_length, _width, _height), thickness(_thickness) {}
-
-    double volume();
-    double surface();
-    void addr();
-    void print();
-};
-
-double extbox::volume() {
-    return (width - 2 * thickness) * (height - 2 * thickness) * (length - 2 * thickness);
-}
-
-void extbox::addr() {
-    box::addr();
-    std::cout << "thickness " << &thickness << std::endl;
-}
-
-void extbox::print() {
-    box::print();
-    std::cout << "thickness " << thickness << std::endl;
-}
-```
-
-```
-#include <iostream>
-#include "extbox.hpp"
-
-int main() {
-    extbox a(10, 8, 5, 1);
-    a.addr();
-    a.print();
-    std::cout << "volume = " << a.volume() << std::endl;
-    return 0;
-}
-```
 
 ### Задание 3 **(2)**
 
